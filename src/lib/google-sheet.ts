@@ -1,5 +1,5 @@
 export const GOOGLE_SCRIPT_URL =
-  "https://script.google.com/macros/s/AKfycby5Rfyht0Fm47M4a8xLQLGDDhgC9Qnpd8ME1-Rlx_antvvka6HPD_4Mwvj9Z9-SENug/exec";
+  "https://script.google.com/macros/s/AKfycbzJQfrIb190BeuR_1hfFbh_LFDnoEMD7zJ6GdTr0HWQJRzPnHYu7md9dMjlqz92RONskw/exec";
 
 export type EnquiryPayload = {
   leadType: "academic" | "business";
